@@ -1,0 +1,14 @@
+.searchContainer{
+margin: 20px auto;
+width: 300px;
+position: relative;
+
+}
+.input{
+    border: none;
+    border-bottom: 1px solid rgb(41, 36, 36);;
+    color: rgb(41, 36, 36);
+    padding: 10px 20px;
+    outline: none;
+    font-size: 16px;
+}

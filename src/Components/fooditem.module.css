@@ -1,0 +1,43 @@
+.itemContainer{
+    background-color:white;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+  
+    overflow: hidden;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.itemImage{
+   
+    max-width: 100%;
+    height: auto;
+    
+}
+.itemContant{
+font-family: Arial, Helvetica, sans-serif;
+text-align: center;
+}
+.itemName{
+font-size: 1em;
+font-weight: 600;
+color:  rgb(41, 36, 36);
+
+}
+.btn{
+    background-color: rgb(42, 143, 113);
+    border: none;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    
+}
+.btnContainer{
+margin: 20px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}

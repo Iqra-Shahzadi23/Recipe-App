@@ -1,0 +1,54 @@
+.recipeCard{
+    max-width: 600px;
+    padding: 20px;
+    margin: 20px auto;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+     border-radius: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+color:  rgb(41, 36, 36);
+ background-color:white;
+
+}
+.recipeName{
+    font-size: 24px;
+   margin: 10px;
+}
+.recipeImg{
+    max-width: 100%;
+    margin-bottom: 10px;
+    height: auto;
+    border-radius: 5px;
+}
+.recipeDetails{
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.recipeInstructions{
+    padding: 0px;
+    border-radius: 5px;
+    color: black;
+}
+.recipeInstructions ul{
+    margin-left: 0px;
+    margin: 10px;
+}
+.Ins{
+    font-size: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 2.5);
+ border-radius: 10px;
+    
+     
+}
+.text{
+    margin: 20px;
+    letter-spacing: 1px;
+     padding: 20px; 
+    
+}
+.Ingredient{
+     font-size: 16px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 2.5);
+ border-radius: 10px;
+}
